@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WanderSoul Travel</title>
+    <link href="jquery/jquery-ui.min.css" rel="stylesheet" />
+    <link href="styles/stylesheet.css" rel="stylesheet" />
+    <link href="styles/stylesheetcontent.css" rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!--Navigation bar-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary ms-auto">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" style="color: #154c79" href="index.html"
+          >WanderSoul Travel</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item active">
+              <a class="nav-link" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="bundles.html">Bundles</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="testimonials.html">Testimonials</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!--Header-->
+    <header id="header-image">
+      <div id="title-style">
+        <h1 id="site-title">WanderSoul Travel</h1>
+        <h4 id="subtitle">Embark on Our WanderSoul-Fueled Travel Adventures</h4>
+      </div>
+    </header>
+
+    <!--bundles content-->
+
+    <h1 class="title-two">Bundles</h1>
+
+    <div class="search-style">
+      <p class="bundle-subtitle">Search by:</p>
+
+      <p class="bundle-text">Location:</p>
+      <div class="text-color">
+        <input
+          type="radio"
+          id="medellin"
+          name="sort"
+          onclick="travelSort(1)"
+        />Medellin<br />
+
+        <input
+          type="radio"
+          id="caribbean"
+          name="sort"
+          onclick="travelSort(0)"
+        />Caribbean<br />
+
+        <br />
+        <p class="bundle-text">Transportation:</p>
+        <input
+          type="radio"
+          id="air-only"
+          name="sort"
+          onclick="travelSort(2)"
+        />Air travel included<br />
+      </div>
+
+      <div class="button-col-style">
+        <button type="submit" class="button-col" onclick="search()">
+          See all bundles
+        </button>
+      </div>
+
+      <div class="partners">
+        <div id="travelpart" class="test-name">***Travel partners:</div>
+        <div>
+          If we do not offer air travel for the trip you are interest in, visit
+          one of our partners for additional bundles:
+        </div>
+
+        <br />
+        <div>
+          <a
+            class="partner-link"
+            href="https://www.travelocity.com/Colombia.d38.Destination-Travel-Guides"
+            >-Travelocity</a
+          >
+        </div>
+        <div>
+          <a
+            class="partner-link"
+            href="https://www.greatvaluevacations.com/vacation-packages/latin-america/colombia"
+            >-Great Value Vacations</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <div id="caribbean_sort_air" class="no_show">
+      <div class="content-two">
+        <div class="test-name">Select your trip to Colombia:</div>
+
+        <div class="bundle-subtitle">Caribbean Coast - 7 Days</div>
+
+        <img
+          src="images/tayrona.jpg"
+          class="bundle-image img-responsive"
+          width="320"
+          alt="Beach at Tayrona Park"
+        />
+
+        <div class="bundle-text">
+          Experience the wonders of the Caribbean coastline with this 7-Day
+          Tour, offering a delightful blend of serene islands, heavenly
+          white-sand beaches, enchanting cloud forests, and the captivating city
+          of Cartagena. Embark on a journey that begins with a full day
+          dedicated to exploring the charming streets of Cartagena, immersing
+          yourself in its historical architecture and captivating museums. Along
+          the way, indulge in a variety of thrilling activities, such as
+          engaging in a lively salsa dance class or savoring the delectable
+          flavors of a chocolate tasting session. Afterward, venture up the
+          picturesque coast to Parque Nacional Tayrona, a paradise brimming with
+          exotic wildlife and pristine stretches of powdery beaches. Embark on
+          an exhilarating trek through lush jungles and alongside rocky shores
+          adorned with boulders. For those seeking further adventure, indulge in
+          bird watching or mountain biking amidst the breathtaking Sierra Nevada
+          mountains in Minca. Return to Cartagena and embark on an unforgettable
+          excursion to the Rosario Islands, where a day of diving or snorkeling
+          awaits, revealing the hidden treasures of the underwater world.
+        </div>
+
+        <div class="test-name">
+          <div class="price-noair">&#36;1009/Per person</div>
+          <div class="price-air">&#36;1599/Per person with air travel</div>
+        </div>
+
+        <div class="button-col-style">
+          <button
+            type="submit"
+            class="button-col"
+            onclick="location.href = '#book-now'"
+          >
+            Book now
+          </button>
+        </div>
+      </div>
+
+      <div id="caribbean_sort_no_air" class="no_show">
+        <div class="content-two">
+          <div class="bundle-subtitle">Caribbean Coast San Andres - 3 Days</div>
+
+          <img
+            src="images/sanandres.jpg"
+            class="bundle-image img-responsive"
+            width="320"
+            alt="Beach at Tayrona Park"
+          />
+
+          <div class="bundle-text">
+            In San Andres Island, Colombia, there are countless exciting
+            activities to indulge in during this three-day visit. Start your
+            adventure by exploring the pristine beaches, such as Playa Spratt
+            Bight, where you can soak up the sun and swim in the crystal-clear
+            waters. For a thrilling underwater experience, embark on a
+            snorkeling or scuba diving excursion to witness the vibrant coral
+            reefs and exotic marine life. Don't miss the chance to visit Johnny
+            Cay, a small nearby island known for its postcard-worthy beaches and
+            lush tropical landscapes. Immerse yourself in the island's rich
+            culture by exploring La Loma, a charming village that offers a
+            glimpse into the traditional way of life in San Andres. Sample
+            delicious local cuisine, such as the famous Rondon seafood stew, and
+            savor refreshing coconut-based drinks. Take a stroll along the
+            picturesque boardwalk of El Malecon, where you can admire stunning
+            ocean views and browse through colorful souvenir shops. For an
+            adrenaline rush, try your hand at various water sports like
+            kayaking, jet skiing, or windsurfing. Take a boat tour to discover
+            the mesmerizing natural wonders of the region, including the
+            mesmerizing Hoyo Soplador, a natural blowhole that shoots water into
+            the air. End your three-day adventure with a mesmerizing sunset
+            cruise, where you can enjoy breathtaking views while sipping on a
+            tropical cocktail.
+          </div>
+
+          <div class="test-name">
+            <div class="price-noair">&#36;1009/Per person</div>
+            <div class="price-air">No air travel option</div>
+          </div>
+
+          <div class="button-col-style">
+            <button
+              type="submit"
+              class="button-col"
+              onclick="location.href = '#book-now'"
+            >
+              Book now
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="medellin_sort_air" class="no_show">
+      <div class="content-two">
+        <div class="bundle-subtitle">
+          Large Cities: Bogota and Medellin - 7 Days
+        </div>
+
+        <img
+          src="images/elpenon.jpg"
+          class="bundle-image img-responsive"
+          width="320"
+          alt="View of Guatape's lakes from top of El Penon de Guatape, Antioquia"
+        />
+
+        <div class="bundle-text">
+          Colombia's two largest cities present a striking contrast. Medellín,
+          known for its laid-back atmosphere and pleasant climate, boasts
+          excellent public transportation and convenient access to major
+          attractions. On the other hand, Bogotá serves as the political hub of
+          the country, bustling with activity, cultural events, and numerous
+          museums. Both cities are highly recommended for a visit. Embarking on
+          a 7-day tour of Bogotá and Medellín, you will begin with three days
+          exploring the capital and its historic center, immersing yourself in
+          its vibrant nightlife. Don't miss the opportunity to venture outside
+          the city for a day trip to the Zipaquira Salt Cathedral. After, you
+          will discover the highlights of the revitalized city of Medellin.
+          Medellín showcases fascinating urban renewal projects, including the
+          Metrocable, a ski-style gondola that provides access to different
+          neighborhoods. In addition to the main attractions, consider adding a
+          thrilling paragliding flight to your itinerary for a dose of adventure
+          and breathtaking views. Wrapping up your week in Colombia, a side trip
+          to Guatapé, a picturesque resort town known for its stunning rock
+          formations and panoramic vistas, will serve as a perfect conclusion to
+          your journey.
+        </div>
+
+        <div class="test-name">
+          <div class="price-noair">&#36;1054/Per person</div>
+          <div class="price-air">&#36;1399/Per person with air travel</div>
+        </div>
+
+        <div class="button-col-style">
+          <button
+            type="submit"
+            class="button-col"
+            onclick="location.href = '#book-now'"
+          >
+            Book now
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="medellin_sort_no_air" class="no_show">
+      <div class="content-two">
+        <div class="bundle-subtitle">Medellin and Coffee Country - 7 Days</div>
+
+        <img
+          src="images/medellin.jpg"
+          class="bundle-image img-responsive"
+          width="320"
+          alt="Medellin city at night"
+        />
+
+        <div class="bundle-text">
+          Embark on a 7-Day Tour that combines the allure of big cities with the
+          captivating landscapes of the Coffee Country. You will start in
+          Medellín, where you can delve into urban exploration before venturing
+          into the paisa region renowned for its coffee plantations, flower
+          farms, and lush forests. This week-long adventure offers a plethora of
+          active experiences, including options such as rafting, horseback
+          riding, mountain biking, and paragliding. Kickstart your journey with
+          an immersive 48-hour stay in vibrant Medellín, Colombia's
+          second-largest city. Explore its plazas, outdoor art, and museums on
+          foot, and then take to the skies for a breathtaking perspective of the
+          city from a paraglider. Additionally, discover the secluded hillside
+          neighborhoods of the city by hopping on the Metrocable. Next, with the
+          convenience of a private car and driver, journey south of Medellín to
+          reach the mesmerizing Coffee Country. Opting for a flight to Armenia
+          can further expedite your travel time. Over the course of three days,
+          embark on day trips to coffee farms, charming small towns, and
+          enchanting nature reserves. Set up your base in the delightful town of
+          Salento, from where you can explore the stunning Valle de Cocora, home
+          to Colombia's most exquisite nature reserves and an ideal destination
+          for memorable hiking experiences. Concluding your adventure, take a
+          flight to Bogotá for a captivating tour of the country's capital city.
+        </div>
+
+        <div class="test-name">
+          <div class="price-noair">&#36;899/Per person</div>
+          <div class="price-air">No air travel option</div>
+        </div>
+
+        <div class="button-col-style">
+          <button
+            type="submit"
+            class="button-col"
+            onclick="location.href = '#book-now'"
+          >
+            Book now
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!--Booking-->
+
+    <h1 class="title-two" id="book-now">Book now!</h1>
+
+    <div class="search-style">
+      <p class="test-name">Select your dates:</p>
+
+      <div id="datepicker-container">
+        <div id="datepicker-center">
+          <div id="datepicker"></div>
+        </div>
+      </div>
+
+      <div class="book-instr">To book:</div>
+      <div class="button-col-style">
+        <button type="submit" class="button-col" onclick="signinRedirect()">
+          Sign-in
+        </button>
+      </div>
+
+      <div class="book-instr">OR</div>
+
+      <div class="button-col-style">
+        <button type="submit" class="button-col" onclick="signinRedirect()">
+          Create account
+        </button>
+      </div>
+    </div>
+
+    <!--Footer-->
+
+    <footer
+      class="footer-style text-center text-lg-start border border-white mt-xl-5 pt-4 bg-body-tertiary"
+    >
+      <div class="container p-4">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+            <h5 class="text-uppercase mb-4">About us</h5>
+
+            <ul class="footer-style-list list-unstyled mb-4">
+              <li>
+                <a href="testimonials.html" class="text-black">Testimonials</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+            <h5 class="text-uppercase mb-4">Bundles</h5>
+
+            <ul class="list-unstyled">
+              <li>
+                <a href="bundles.html" class="text-black"
+                  >Search by transportation/location</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+            <h5 class="text-uppercase mb-4">Account</h5>
+
+            <ul class="footer-style-list list-unstyled mb-4">
+              <li>
+                <a href="signup.html" class="text-black">Create account</a>
+              </li>
+              <li>
+                <a href="signup.html" class="text-black">Sign-in</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+            <h5 class="text-uppercase mb-4">Contact us</h5>
+
+            <ul class="footer-style-list list-unstyled mb-4">
+              <li>45730 Ashburn Road, Ashburn, VA</li>
+              <li>(803)-500-3224</li>
+              <li>
+                <a href="mailto:info@wandersoultravel.com" class="text-black"
+                  >info@wandersoultravel.com</a
+                >
+              </li>
+              <li></li>
+              <li id="footer-icons">
+                <div class="text-center p-3"></div>
+
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-linkedin"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-youtube"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div id="name-footer" class="text-center">
+          <p>&copy; 2021 Estefania Sargeant</p>
+          <p style="font-size: 0.75rem">Images provided by Unsplash</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="jquery/jquery-3.7.1.js"></script>
+    <script src="jquery/jquery-ui.min.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
