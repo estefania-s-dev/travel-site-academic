@@ -58,4 +58,4 @@ This project highlights the ability to build a structured, user-centric web envi
 
 ---
 
-🚀 **Looking for the upgraded version?** Check out the [Refactored Version](link-to-your-other-repo) for the modernized UI..
+🚀 **Looking for the upgraded version?** Check out the [Refactored Version](https://github.com/estefania-s-dev/travel-site-refactored#readme) for the modernized UI..
